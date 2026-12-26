@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-163141-A8B2-WisemanStrictPartitionNinthDifference",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "fd62db095111cc511e190c075f8445a55b2b303f02f546879e986d2a1472ba7c",
+      "source": {
+        "revision": "e8e4dffc70447e97ce37220d3298299e7642dfdc",
+        "path": "README.md",
+        "sha256": "f271438d27351871baedb2176db3a0b8010ceb8fb9db3bd94efb48e3b1d2a946",
+        "authors": [
+          "Gus Wiseman"
+        ],
+        "locator": "Gus Wiseman, OEIS A377285, revision twenty-six, lines three and four, Wiseman’s question about the ninth differences.",
+        "prior_credit": "Gus Wiseman posed the ninth-order question in December 2024. In December 2026 ckpxgfnksd-max reported a negative answer to the existence question, combining exact computation with a tail estimate based on Dong and Ji. The target states that answer as nonvanishing."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the ninth forward difference of the strict partition counts nonzero at every input? Equivalently, is\n\n$$D_9(m)\\ne 0\\quad\\text{for every integer }m\\ge 0\\,?$$",
+          "title": "The ninth forward differences of the strict partition counts never vanish",
+          "value": "The published argument separates a finite range from the tail starting at input 2256. The target tests the resulting answer at every input, including the sign changes before the tail."
+        },
+        "zh": {
+          "statement": "严格分拆数的九阶向前差分是否处处非零？也就是说，是否对所有整数 $m\\ge 0$ 都有\n\n$$D_9(m)\\ne 0\\,?$$",
+          "title": "严格分拆数的九阶向前差分处处非零",
+          "value": "已有论述把有限计算与从下标 2256 开始的尾部估计分开。命题要求核对所有下标，包括尾部之前发生变号的区间。"
+        }
+      }
+    }
+  }
 }
