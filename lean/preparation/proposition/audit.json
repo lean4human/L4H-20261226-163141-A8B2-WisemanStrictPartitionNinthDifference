@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At input zero the empty partition is counted once. At input one there is only the singleton partition.",
+      "clause": "parts",
+      "conclusion": "The natural cardinality is cast to integers as the zeroth difference row before any subtraction.",
+      "definitions": "Nat.Partition.distincts filters natural partitions by absence of repeated parts, exactly the A000009 count.",
+      "dependencies": "The pinned Mathlib partition definition and its finite cardinality supply the only counting dependency.",
+      "hypotheses": "Parts are positive and distinct and their order is immaterial; the finite set is the ordinary set of partitions.",
+      "nonvacuity": "The first counting values are one at inputs zero, one and two, then two at input three, matching the partition product.",
+      "quantifiers": "The partition input is any natural number, with one cardinality computed at each input independently.",
+      "scope_and_credit": "The source links A000009 at line three; eltociear records the matching external definition in the credited pinned file.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order zero returns the original count. At input zero the next value used is the value at input one.",
+      "clause": "step",
+      "conclusion": "Iterating next-minus-current forwards gives the source row at the designated order, not the backward difference.",
+      "definitions": "One difference is the next value minus the current value, with both in the integer ring.",
+      "dependencies": "Natural recursion fixes the order and integer subtraction fixes the signs. The external forward function has the same equation.",
+      "hypotheses": "No modular reduction or positivity assumption is part of the definition. Negative results are retained exactly.",
+      "nonvacuity": "The seventh row has positive and negative entries in its first two positions and the finite replay matches both.",
+      "quantifiers": "The recursion is indexed by a natural order and a natural input. Each step evaluates the preceding row twice.",
+      "scope_and_credit": "Source lines seven and eight implement exactly this convention, and the linked Lean definition has the same domain and subtraction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input zero is the first position, and no finite computation cutoff appears in the Lean proposition.",
+      "clause": "question",
+      "conclusion": "Each entry must differ from zero, which is classically equivalent to denying a zero anywhere in the ninth row.",
+      "definitions": "D9 is the ninth iterate of the signed forward difference applied to the strict partition counts.",
+      "dependencies": "The exact Lean text elaborates under pinned Mathlib. The later written answer combines the finite scan with the Bessel error bound, which was checked as external mathematics.",
+      "hypotheses": "Gus Wiseman asks whether there exists a zero. The target is the negative answer with the same domain.",
+      "nonvacuity": "The independent modular calculation gives nonzero residues throughout the first one hundred thousand inputs, including zero.",
+      "quantifiers": "The target asserts nonvanishing at every natural input m for the single fixed order nine, with no upper bound.",
+      "scope_and_credit": "The OEIS question is Wiseman’s. The distinct later answer is credited to ckpxgfnksd-max; Dong and Ji supply the asymptotic estimate.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b64a842b7374a5e3b1138051e2d21837a0c6bc1a5c0df523acd4487e410e3861",
+  "repository": "lean4human/L4H-20261226-163141-A8B2-WisemanStrictPartitionNinthDifference",
+  "reviewer_operation": "site-review-iT9jeNci-RU__qwEJSL8RRljeW3C_VaSwnNae8jJHtI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The three clauses cover the count, its signed recurrence, and the negative answer to the full order-nine existence question. Inputs begin at zero and range without an upper limit. A finite cutoff in the later proof and the separate first-position numerical bound do not replace the all-input conclusion.",
+  "source_digest": "f271438d27351871baedb2176db3a0b8010ceb8fb9db3bd94efb48e3b1d2a946",
+  "target_id": "proposition"
+}
