@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fd62db095111cc511e190c075f8445a55b2b303f02f546879e986d2a1472ba7c",
-      "source": {
-        "revision": "e8e4dffc70447e97ce37220d3298299e7642dfdc",
-        "path": "README.md",
-        "sha256": "f271438d27351871baedb2176db3a0b8010ceb8fb9db3bd94efb48e3b1d2a946",
-        "authors": [
-          "Gus Wiseman"
-        ],
-        "locator": "Gus Wiseman, OEIS A377285, revision twenty-six, lines three and four, Wiseman’s question about the ninth differences.",
-        "prior_credit": "Gus Wiseman posed the ninth-order question in December 2024. In December 2026 ckpxgfnksd-max reported a negative answer to the existence question, combining exact computation with a tail estimate based on Dong and Ji. The target states that answer as nonvanishing."
-      },
       "reading": {
         "en": {
           "statement": "Is the ninth forward difference of the strict partition counts nonzero at every input? Equivalently, is\n\n$$D_9(m)\\ne 0\\quad\\text{for every integer }m\\ge 0\\,?$$",
@@ -35,7 +23,43 @@
           "title": "严格分拆数的九阶向前差分处处非零",
           "value": "已有论述把有限计算与从下标 2256 开始的尾部估计分开。命题要求核对所有下标，包括尾部之前发生变号的区间。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Order nine only, starting at input zero. No lower bound of one hundred thousand is imposed.",
+        "correspondence": {
+          "conclusion": "Every ninth forward difference is nonzero.",
+          "correspondence": "The source asks whether a zero occurs. The written answer is no, so the target is the negation of that existence statement. Each input corresponds to its successor as a position. The reported lower bound for a possible zero is a separate point.",
+          "definitions": "Nonnegative inputs and difference orders. Partition parts are distinct positive integers. Every subtraction takes place in the integers.",
+          "hypotheses": "Let $q(m)$ count partitions of a nonnegative integer $m$ into distinct positive parts, ignoring order. Count the empty partition once, so $q(0)=1$. Define integer forward differences by\n\n$$D_0(m)=q(m),\\qquad D_{r+1}(m)=D_r(m+1)-D_r(m).$$\n\nPosition one in a row corresponds to $m=0$.",
+          "reviewer": "site-review-iT9jeNci-RU__qwEJSL8RRljeW3C_VaSwnNae8jJHtI",
+          "scope": "Order nine only, starting at input zero. No lower bound of one hundred thousand is imposed.",
+          "source_statement": "Is the ninth forward difference of the strict partition counts nonzero at every input? Equivalently, is\n\n$$D_9(m)\\ne 0\\quad\\text{for every integer }m\\ge 0\\,?$$"
+        },
+        "dependencies": "Mathlib distinct partitions and their finite cardinality, natural recursion and integer subtraction.",
+        "domains": "Nonnegative inputs and difference orders. Partition parts are distinct positive integers. Every subtraction takes place in the integers.",
+        "evidence": {
+          "audit_sha256": "b283b5637830a5de1e1a68658eb081c63f545a994b8fb8331a87ab29110aa476",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b64a842b7374a5e3b1138051e2d21837a0c6bc1a5c0df523acd4487e410e3861"
+        },
+        "nonvacuity": "The empty partition gives one. The ninth row begins with sixty-four and the thirteenth with five hundred fifty. The twelfth row has a zero at input forty-six.",
+        "preparer": "site-publication-e8e4dffc70447e97ce37220d3298299e7642dfdc",
+        "reviewer": "site-review-iT9jeNci-RU__qwEJSL8RRljeW3C_VaSwnNae8jJHtI",
+        "source_sha256": "f271438d27351871baedb2176db3a0b8010ceb8fb9db3bd94efb48e3b1d2a946",
+        "target_digest": "fd62db095111cc511e190c075f8445a55b2b303f02f546879e986d2a1472ba7c"
+      },
+      "source": {
+        "authors": [
+          "Gus Wiseman"
+        ],
+        "locator": "Gus Wiseman, OEIS A377285, revision twenty-six, lines three and four, Wiseman’s question about the ninth differences.",
+        "path": "README.md",
+        "prior_credit": "Gus Wiseman posed the ninth-order question in December 2024. In December 2026 ckpxgfnksd-max reported a negative answer to the existence question, combining exact computation with a tail estimate based on Dong and Ji. The target states that answer as nonvanishing.",
+        "revision": "e8e4dffc70447e97ce37220d3298299e7642dfdc",
+        "sha256": "f271438d27351871baedb2176db3a0b8010ceb8fb9db3bd94efb48e3b1d2a946"
+      },
+      "state": "ready",
+      "target_digest": "fd62db095111cc511e190c075f8445a55b2b303f02f546879e986d2a1472ba7c"
     }
   }
 }
