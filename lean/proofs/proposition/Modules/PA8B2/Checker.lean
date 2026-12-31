@@ -1,5 +1,3 @@
-import Init
-
 def delta0 (n : Nat) : Int :=
   if n = 0 then 1 else 0
 
